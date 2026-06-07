@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="cataleg-a-html.xsl"?>
+<cataleg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="catalog.xsd">
+    <llibreria>
+        <id>LC-001</id>
+        <nom>Llibreria Central</nom>
+        <ciutat>Barcelona</ciutat>
+    </llibreria>
+    <llibres>
+        <llibre>
+            <titol>Don Quixot de la Manxa</titol>
+            <autor>Miguel de Cervantes</autor>
+            <isbn>9788467034241</isbn>
+            <any>2016</any>
+            <editorial>Penguin Clásicos</editorial>
+            <preu>12.95</preu>
+        </llibre>
+        <llibre>
+            <titol>La plaça del Diamant</titol>
+            <autor>Mercè Rodoreda</autor>
+            <isbn>9788472233800</isbn>
+            <any>2019</any>
+            <editorial>Club Editor</editorial>
+            <preu>18.50</preu>
+        </llibre>
+        <llibre>
+            <titol>El joc de l'àngel</titol>
+            <autor>Carlos Ruiz Zafón</autor>
+            <isbn>9788408094352</isbn>
+            <any>2008</any>
+            <editorial>Planeta</editorial>
+            <preu>21.90</preu>
+        </llibre>
+    </llibres>
+</cataleg>

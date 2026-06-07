@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="cataleg-a-html.xsl"?>
+<cataleg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="catalog.xsd">
+    <llibreria>
+        <id>LN-002</id>
+        <nom>Llibreria Nord</nom>
+        <ciutat>Girona</ciutat>
+    </llibreria>
+    <llibres>
+        <llibre>
+            <titol>El Quixot</titol>
+            <autor>Miguel de Cervantes</autor>
+            <isbn>9788467034241</isbn>
+            <any>2015</any>
+            <editorial>Penguin Clásicos</editorial>
+            <preu>14.50</preu>
+        </llibre>
+        <llibre>
+            <titol>La templanza</titol>
+            <autor>María Dueñas</autor>
+            <isbn>9788408138242</isbn>
+            <any>2015</any>
+            <editorial>Planeta</editorial>
+            <preu>19.90</preu>
+        </llibre>
+        <llibre>
+            <titol>La meva història</titol>
+            <autor>Michelle Obama</autor>
+            <isbn>9788401022203</isbn>
+            <any>2018</any>
+            <editorial>Plaza &amp; Janés</editorial>
+            <preu>22.90</preu>
+        </llibre>
+    </llibres>
+</cataleg>

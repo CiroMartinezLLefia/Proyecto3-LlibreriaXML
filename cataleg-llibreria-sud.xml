@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="cataleg-a-html.xsl"?>
+<cataleg xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="catalog.xsd">
+    <llibreria>
+        <id>LS-003</id>
+        <nom>Llibreria Sud</nom>
+        <ciutat>Tarragona</ciutat>
+    </llibreria>
+    <llibres>
+        <llibre>
+            <titol>Cien años de soledad</titol>
+            <autor>Gabriel García Márquez</autor>
+            <isbn>9788439722380</isbn>
+            <any>2009</any>
+            <editorial>DeBolsillo</editorial>
+            <preu>9.95</preu>
+        </llibre>
+        <llibre>
+            <titol>El petit príncep</titol>
+            <autor>Antoine de Saint-Exupéry</autor>
+            <isbn>9788424663186</isbn>
+            <any>2018</any>
+            <editorial>La Galera</editorial>
+            <preu>10.00</preu>
+        </llibre>
+        <llibre>
+            <titol>Sàpiens</titol>
+            <autor>Yuval Noah Harari</autor>
+            <isbn>9788499309415</isbn>
+            <any>2014</any>
+            <editorial>Edicions 62</editorial>
+            <preu>18.90</preu>
+        </llibre>
+    </llibres>
+</cataleg>

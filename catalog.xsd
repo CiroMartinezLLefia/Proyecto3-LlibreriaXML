@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <!-- Definició de l'element arrel -->
+    <xs:element name="cataleg">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="llibreria" type="llibreriaType"/>
+                <xs:element name="llibres" type="llibresType"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <!-- Tipus complex per a la llibreria -->
+    <xs:complexType name="llibreriaType">
+        <xs:sequence>
+            <xs:element name="id" type="idLlibreriaType"/>
+            <xs:element name="nom" type="xs:string"/>
+            <xs:element name="ciutat" type="xs:string"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Restricció per a l'ID de la llibreria (ex: LC-001) -->
+    <xs:simpleType name="idLlibreriaType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="L[A-Z]-[0-9]{3}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Tipus complex per a la llista de llibres -->
+    <xs:complexType name="llibresType">
+        <xs:sequence>
+            <xs:element name="llibre" type="llibreType" maxOccurs="unbounded"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Tipus complex per a un llibre individual -->
+    <xs:complexType name="llibreType">
+        <xs:sequence>
+            <xs:element name="titol" type="xs:string"/>
+            <xs:element name="autor" type="xs:string"/>
+            <xs:element name="isbn" type="isbnType"/>
+            <xs:element name="any" type="anyType"/>
+            <xs:element name="editorial" type="xs:string" minOccurs="0"/>
+            <xs:element name="preu" type="preuType" minOccurs="0"/>
+        </xs:sequence>
+    </xs:complexType>
+
+    <!-- Restricció per a l'ISBN (exactament 13 dígits numèrics) -->
+    <xs:simpleType name="isbnType">
+        <xs:restriction base="xs:string">
+            <xs:pattern value="[0-9]{13}"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Restricció per a l'any de publicació (entre 1000 i 2099) -->
+    <xs:simpleType name="anyType">
+        <xs:restriction base="xs:integer">
+            <xs:minInclusive value="1000"/>
+            <xs:maxInclusive value="2099"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <!-- Restricció per al preu (mínim 0, amb format decimal) -->
+    <xs:simpleType name="preuType">
+        <xs:restriction base="xs:decimal">
+            <xs:minInclusive value="0.00"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+</xs:schema>
