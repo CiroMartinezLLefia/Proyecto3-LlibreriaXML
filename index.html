@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projecte 3 - Llibreria XML</title>
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --primary-hover: #4338ca;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --border: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            box-sizing: border-box;
+        }
+
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 0 0 10px 0;
+            color: var(--text-main);
+            font-weight: 800;
+            letter-spacing: -0.025em;
+        }
+
+        header p {
+            font-size: 18px;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+        }
+
+        .card h2 {
+            font-size: 20px;
+            margin: 0 0 8px 0;
+            color: var(--text-main);
+        }
+
+        .card p {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin: 0 0 20px 0;
+            flex-grow: 1;
+            line-height: 1.5;
+        }
+
+        .links-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 16px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: background-color 0.15s, color 0.15s;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: #ffffff;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .btn-secondary {
+            background-color: #f1f5f9;
+            color: #334155;
+            border: 1px solid #cbd5e1;
+        }
+
+        .btn-secondary:hover {
+            background-color: #e2e8f0;
+            color: #0f172a;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 14px;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border);
+            padding-top: 20px;
+            margin-top: 40px;
+        }
+
+        footer a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Projecte 3: Llibreria XML</h1>
+            <p>Catàleg Llibreria Central en HTML - Panell de Visualització</p>
+        </header>
+
+        <main>
+            <div class="grid">
+                <!-- Llibreria Central -->
+                <div class="card">
+                    <h2>Llibreria Central</h2>
+                    <p>Catàleg de referència de la Central a Barcelona (ID: LC-001).</p>
+                    <div class="links-group">
+                        <a href="cataleg-llibreria-central.html" class="btn btn-primary">Veure HTML Pre-processat</a>
+                        <a href="cataleg-llibreria-central.xml" class="btn btn-secondary" target="_blank">Veure XML Dinàmic</a>
+                    </div>
+                </div>
+
+                <!-- Llibreria Nord -->
+                <div class="card">
+                    <h2>Llibreria Nord</h2>
+                    <p>Catàleg de la llibreria de Girona (ID: LN-002).</p>
+                    <div class="links-group">
+                        <a href="cataleg-llibreria-nord.html" class="btn btn-primary">Veure HTML Pre-processat</a>
+                        <a href="cataleg-llibreria-nord.xml" class="btn btn-secondary" target="_blank">Veure XML Dinàmic</a>
+                    </div>
+                </div>
+
+                <!-- Llibreria Sud -->
+                <div class="card">
+                    <h2>Llibreria Sud</h2>
+                    <p>Catàleg de la llibreria de Tarragona (ID: LS-003).</p>
+                    <div class="links-group">
+                        <a href="cataleg-llibreria-sud.html" class="btn btn-primary">Veure HTML Pre-processat</a>
+                        <a href="cataleg-llibreria-sud.xml" class="btn btn-secondary" target="_blank">Veure XML Dinàmic</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Report and Assets Card -->
+            <div class="card" style="margin-bottom: 20px;">
+                <h2>Documentació del Projecte</h2>
+                <p>Accedeix a l'esquema de validació XSD, al full d'estil transformador XSLT i a l'informe complet del projecte.</p>
+                <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+                    <a href="informe-projecte3.md" class="btn btn-secondary" style="flex: 1; min-width: 150px;">Informe del Projecte (MD)</a>
+                    <a href="catalog.xsd" class="btn btn-secondary" style="flex: 1; min-width: 150px;" target="_blank">Esquema catalog.xsd</a>
+                    <a href="cataleg-a-html.xsl" class="btn btn-secondary" style="flex: 1; min-width: 150px;" target="_blank">Full d'estils cataleg-a-html.xsl</a>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            Desenvolupat per Ciro • Visualitza el codi a <a href="https://github.com" target="_blank">GitHub</a>
+        </footer>
+    </div>
+</body>
+</html>
